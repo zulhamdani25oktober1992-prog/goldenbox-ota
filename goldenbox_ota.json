@@ -1,8 +1,8 @@
 {
-  "version_code": 3,
-  "version_name": "1.0.2",
-  "changelog": "- Aktifkan aplikasi Magisk secara permanen\n- Nonaktifkan Chromecast bawaan untuk hemat RAM\n- Perbaikan blokir auto-install SDMC/PAI",
+  "version_code": 4,
+  "version_name": "1.0.3",
+  "changelog": "- Aktifkan USB/WiFi Debugging (ADB 5555) otomatis\n- Sembunyikan root untuk Hik-Connect (MagiskHide/DenyList)\n- Aktifkan Magisk & nonaktifkan Chromecast bawaan",
   "zip_url": "https://raw.githubusercontent.com/zulhamdani25oktober1992-prog/goldenbox-ota/refs/heads/main/goldenbox_update.zip",
-  "sha256": "26aa23acc7ded853d0effa823a03900792ab77d115a6c8508d5ede389f5fef89",
-  "reboot": false
+  "sha256": "7f5a162f207801d7796eda8171db1fc83a7b8d18faef821cef4a4b6113282309",
+  "reboot": true
 }
