@@ -1,8 +1,8 @@
 {
-  "version_code": 5,
-  "version_name": "1.0.4",
-  "changelog": "- Sembunyikan jejak root agar Hik-Connect & app anti-root lancar dibuka\n- Root Goldenbox tetap aktif via /sbin/magisk su",
+  "version_code": 6,
+  "version_name": "1.0.5",
+  "changelog": "- Hapus penyembunyian su & aktifkan kembali Magisk secara normal\n- Perbaikan stabilitas aktivasi & skrip ODM",
   "zip_url": "https://raw.githubusercontent.com/zulhamdani25oktober1992-prog/goldenbox-ota/refs/heads/main/goldenbox_update.zip",
-  "sha256": "b7990621c6aef49ccf5032a80c513c940097d553dcb250060893b649ba035cf6",
+  "sha256": "",
   "reboot": false
 }
