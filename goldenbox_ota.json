@@ -1,8 +1,8 @@
 {
-  "version_code": 4,
-  "version_name": "1.0.3",
-  "changelog": "- Aktifkan USB/WiFi Debugging (ADB 5555) otomatis\n- Sembunyikan root untuk Hik-Connect (MagiskHide/DenyList)\n- Aktifkan Magisk & nonaktifkan Chromecast bawaan",
+  "version_code": 5,
+  "version_name": "1.0.4",
+  "changelog": "- Sembunyikan jejak root agar Hik-Connect & app anti-root lancar dibuka\n- Root Goldenbox tetap aktif via /sbin/magisk su",
   "zip_url": "https://raw.githubusercontent.com/zulhamdani25oktober1992-prog/goldenbox-ota/refs/heads/main/goldenbox_update.zip",
-  "sha256": "7f5a162f207801d7796eda8171db1fc83a7b8d18faef821cef4a4b6113282309",
-  "reboot": true
+  "sha256": "b7990621c6aef49ccf5032a80c513c940097d553dcb250060893b649ba035cf6",
+  "reboot": false
 }
