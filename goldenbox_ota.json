@@ -1,8 +1,8 @@
 {
   "version_code": 3,
   "version_name": "1.0.2",
-  "changelog": "- Update goldenboxtv_cleanup.sh (nonaktifkan Chromecast / Google Cast & Backdrop)",
+  "changelog": "- Aktifkan aplikasi Magisk secara permanen\n- Nonaktifkan Chromecast bawaan untuk hemat RAM\n- Perbaikan blokir auto-install SDMC/PAI",
   "zip_url": "https://raw.githubusercontent.com/zulhamdani25oktober1992-prog/goldenbox-ota/refs/heads/main/goldenbox_update.zip",
-  "sha256": "e7e108c0ed271f8852529ded715e2a5ebef7faa0c19577fa12ab926fd9999de7",
+  "sha256": "26aa23acc7ded853d0effa823a03900792ab77d115a6c8508d5ede389f5fef89",
   "reboot": false
 }
