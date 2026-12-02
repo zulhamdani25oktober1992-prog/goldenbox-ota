@@ -1,8 +1,8 @@
 {
-  "version_code": 1,
-  "version_name": "1.0.0",
-  "changelog": "Versi awal Goldenbox TV",
-  "zip_url": "",
-  "sha256": "",
-  "reboot": true
+  "version_code": 2,
+  "version_name": "1.0.1",
+  "changelog": "- Gabung menu Timer & Auto Mati STB\n- Optimasi Update Sistem Online",
+  "zip_url": "https://raw.githubusercontent.com/zulhamdani25oktober1992-prog/goldenbox-ota/refs/heads/main/goldenbox_update.zip",
+  "sha256": "35f9b61c59cf341d6337ab88ec75adc5858eaf41679737e13e3c5787dbc5b96b",
+  "reboot": false
 }
