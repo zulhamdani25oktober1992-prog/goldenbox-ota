@@ -1,8 +1,8 @@
-﻿{
-    "changelog":  "- Pembaruan sistem rutin\n- Peningkatan stabilitas dan performa\n- Perbaikan bug internal",
-    "sha256":  "6436d302b0ddaa92f59af0c8302d460ef8964482bd00002c66e8aebf3758d1ed",
+{
+    "changelog":  "- Perbaikan stabilitas: mencegah proses gservices restart berulang (max_cached_processes=32) agar STB tidak panas/berat",
+    "sha256":  "90f3fc58efc35ab9620ec099eb19d42dc441246c746ccc38b2cce7fe471770c2",
     "reboot":  true,
-    "version_name":  "1.1.8",
+    "version_name":  "1.1.9",
     "zip_url":  "https://raw.githubusercontent.com/zulhamdani25oktober1992-prog/goldenbox-ota/refs/heads/main/goldenbox_update.zip",
-    "version_code":  19
+    "version_code":  20
 }
