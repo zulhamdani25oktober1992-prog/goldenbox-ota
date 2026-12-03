@@ -1,8 +1,8 @@
 ﻿{
-    "changelog":  "- Pengaman aktivasi: unit yang 3x boot tanpa aktivasi otomatis dibuka menu + ADB (tidak perlu flash ulang)\n- Kalau aplikasi aktivasi hilang, unit masuk mode penyelamatan (tidak terkunci)\n- ADB MATI sebelum aktivasi, lalu HIDUP otomatis setelah aktivasi\n- Bootloop setelah aktivasi diperbaiki: hide-root tidak dijalankan otomatis saat boot\n- ADB tidak lagi stop/start berulang\n- APK Control Center dicari otomatis + diverifikasi\n- STB restart otomatis setelah update\n- Nama model otomatis mengikuti RAM: 2GB = B860H V2, 1GB = B860H V1\n- Penanda versi hanya ditulis kalau update berhasil",
-    "sha256":  "ec62ffc6ee5140d24471734068bc38ab786b963ece663a02a1942014a8827cf1",
+    "changelog":  "- Mode penyelamatan HANYA membuka ADB; menu tetap terkunci (tidak bisa dipakai gratis)\n- Pengaman aktivasi: unit yang 3x boot tanpa aktivasi otomatis dibuka menu + ADB (tidak perlu flash ulang)\n- Kalau aplikasi aktivasi hilang, unit masuk mode penyelamatan (tidak terkunci)\n- ADB MATI sebelum aktivasi (firmware aman dari pembobolan jaringan), lalu HIDUP otomatis setelah aktivasi\n- Bootloop setelah aktivasi diperbaiki: hide-root tidak lagi dijalankan otomatis saat boot\n- ADB tidak lagi stop/start berulang (penyebab adbd kacau)\n- APK Control Center dicari otomatis + diverifikasi\n- STB restart otomatis setelah update agar semua perubahan langsung aktif\n- Nama model otomatis mengikuti RAM: 2GB = B860H V2, 1GB = B860H V1\n- Penanda versi hanya ditulis kalau update benar-benar berhasil",
+    "sha256":  "56c5b9e7edb7e0b72f9db022e8387dfc910f8882f0be4eb0514f28b04a50a5d3",
     "reboot":  true,
-    "version_name":  "1.1.3",
+    "version_name":  "1.1.4",
     "zip_url":  "https://raw.githubusercontent.com/zulhamdani25oktober1992-prog/goldenbox-ota/refs/heads/main/goldenbox_update.zip",
-    "version_code":  14
+    "version_code":  15
 }
