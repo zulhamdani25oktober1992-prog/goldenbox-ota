@@ -1,8 +1,8 @@
 {
-  "version_code": 6,
-  "version_name": "1.0.5",
-  "changelog": "- Hapus penyembunyian su & aktifkan kembali Magisk secara normal\n- Perbaikan stabilitas aktivasi & skrip ODM",
+  "version_code": 7,
+  "version_name": "1.0.6",
+  "changelog": "- Watchdog: reboot otomatis setelah STB sleep 10 menit dihapus (STB tetap standby, tidak restart sendiri)\n- Timer mati & jadwal shutdown harian tetap berfungsi\n- Proses update langsung me-restart watchdog, tidak perlu reboot",
   "zip_url": "https://raw.githubusercontent.com/zulhamdani25oktober1992-prog/goldenbox-ota/refs/heads/main/goldenbox_update.zip",
-  "sha256": "",
+  "sha256": "316c6e098d369d12b4bbd600640b600bfff8f4610f9cd58295fd9f9e1b9c5d65",
   "reboot": false
 }
