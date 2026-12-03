@@ -1,8 +1,8 @@
 {
-  "version_code": 7,
-  "version_name": "1.0.6",
-  "changelog": "- Watchdog: reboot otomatis setelah STB sleep 10 menit dihapus (STB tetap standby, tidak restart sendiri)\n- Timer mati & jadwal shutdown harian tetap berfungsi\n- Proses update langsung me-restart watchdog, tidak perlu reboot",
+  "version_code": 8,
+  "version_name": "1.0.7",
+  "changelog": "- Menu baru di Goldenbox Control Center: Sembunyikan Root (aman untuk Hik-Connect, iVMS, EZVIZ, Netflix)\n- Root & ADB 5555 tetap aktif setelah aktivasi dan tahan reboot\n- OTA/guard tidak lagi membuka root yang sudah disembunyikan\n- Proses update langsung me-restart watchdog, tidak perlu reboot",
   "zip_url": "https://raw.githubusercontent.com/zulhamdani25oktober1992-prog/goldenbox-ota/refs/heads/main/goldenbox_update.zip",
-  "sha256": "316c6e098d369d12b4bbd600640b600bfff8f4610f9cd58295fd9f9e1b9c5d65",
+  "sha256": "00eef501fd9edaff0137a0b9cae1d11602c8461d3820e701f04bb6030287b140",
   "reboot": false
 }
