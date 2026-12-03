@@ -1,8 +1,8 @@
 ﻿{
-    "version_code":  8,
-    "version_name":  "1.0.7",
-    "changelog":  "- Menu baru di Goldenbox Control Center: Sembunyikan Root (aman untuk Hik-Connect, iVMS, EZVIZ, Netflix)\n- Root \u0026 ADB 5555 tetap aktif setelah aktivasi dan tahan reboot\n- OTA/guard tidak lagi membuka root yang sudah disembunyikan\n- Proses update langsung me-restart watchdog, tidak perlu reboot",
+    "changelog":  "- ADB jaringan (port 5555) selalu aktif, sebelum maupun sesudah aktivasi, dan dinyalakan ulang otomatis tiap boot\n- Menu Sembunyikan Root (aman untuk Hik-Connect, iVMS, EZVIZ, Netflix)\n- Root tetap aktif setelah aktivasi dan tahan reboot\n- OTA/guard tidak lagi membuka root yang sudah disembunyikan",
+    "sha256":  "15f4082164482a1906f6a50f8571036a381cb9ce171e22a7124496406f05b75e",
+    "reboot":  false,
+    "version_name":  "1.0.8",
     "zip_url":  "https://raw.githubusercontent.com/zulhamdani25oktober1992-prog/goldenbox-ota/refs/heads/main/goldenbox_update.zip",
-    "sha256":  "db2e9f8ffd654295c403b0eeb59b91c7723921af09eab2ed2d3a370b729084d5",
-    "reboot":  false
+    "version_code":  9
 }
