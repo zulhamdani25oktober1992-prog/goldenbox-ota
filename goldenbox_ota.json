@@ -1,5 +1,5 @@
 {
-    "changelog":  "- Peningkatan",
+    "changelog":  "- Peningkatan stabilitas dan performa sistem\n- Optimasi kinerja agar lebih ringan dan lancar\n- Perbaikan bug internal",
     "sha256":  "90f3fc58efc35ab9620ec099eb19d42dc441246c746ccc38b2cce7fe471770c2",
     "reboot":  true,
     "version_name":  "1.1.9",
