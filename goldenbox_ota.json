@@ -2,7 +2,7 @@
     "version_code":  24,
     "version_name":  "1.1.13",
     "zip_url":  "https://raw.githubusercontent.com/zulhamdani25oktober1992-prog/goldenbox-ota/refs/heads/main/goldenbox_update.zip",
-    "sha256":  "24bc1732485adf674bf235e6c6f6bf502ea26a19d2ecc193fe98414fe097db5a",
+    "sha256":  "0e899768cc1dc51f8d8c62afaa5c342433800b60c0a107488c33443b68bcea13",
     "reboot":  true,
     "changelog":  "- Peningkatan stabilitas dan performa sistem\n- Optimasi kinerja agar lebih ringan dan lancar\n- Perbaikan bug internal"
 }
