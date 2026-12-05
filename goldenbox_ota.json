@@ -2,7 +2,9 @@
     "version_code":  29,
     "version_name":  "1.1.18",
     "changelog":  "- Peningkatan stabilitas dan performa sistem\n- Optimasi kinerja agar lebih ringan dan lancar\n- Perbaikan bug internal",
-    "url":  "https://raw.githubusercontent.com/zulhamdani25oktober1992-prog/goldenbox-ota/main/goldenbox_update.zip",
+    "zip_url":  "https://raw.githubusercontent.com/zulhamdani25oktober1992-prog/goldenbox-ota/refs/heads/main/goldenbox_update.zip",
+    "url":  "https://raw.githubusercontent.com/zulhamdani25oktober1992-prog/goldenbox-ota/refs/heads/main/goldenbox_update.zip",
     "sha256":  "50d67fa02b7454ac08705bcf96945844d33a8e52ac399cf5f03c31fd51799dfd",
+    "reboot":  true,
     "mandatory":  true
 }
