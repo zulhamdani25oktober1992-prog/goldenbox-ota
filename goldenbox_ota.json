@@ -3,6 +3,6 @@
     "version_name":  "1.1.18",
     "changelog":  "- Peningkatan stabilitas dan performa sistem\n- Optimasi kinerja agar lebih ringan dan lancar\n- Perbaikan bug internal",
     "url":  "https://raw.githubusercontent.com/zulhamdani25oktober1992-prog/goldenbox-ota/main/goldenbox_update.zip",
-    "sha256":  "1da8a3aeb07c5bf4632375c25054cfcc388d6e3cddae07bbe730bbe90b08daad",
+    "sha256":  "3b5312075519a28976d55fe73114d7439dfb91f1e9a1b0acb0e60cbd41894f82",
     "mandatory":  true
 }
