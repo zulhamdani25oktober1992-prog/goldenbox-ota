@@ -1,8 +1,8 @@
 {
-    "version_code": 30,
-    "version_name": "1.1.19",
+    "version_code": 31,
+    "version_name": "1.1.20",
     "zip_url": "https://raw.githubusercontent.com/zulhamdani25oktober1992-prog/goldenbox-ota/refs/heads/main/goldenbox_update.zip",
-    "sha256": "78d64a533525feb36a843febb08436922db666cf445967af3fed0965621a1ce8",
+    "sha256": "15f67a2d78f9612403590f6926010c27a0cccc98c7888c58bed9bda536a901bb",
     "reboot": true,
-    "changelog": "- Peningkatan stabilitas dan performa sistem\n- Optimasi kinerja agar lebih ringan dan lancar\n- Perbaikan bug internal"
+    "changelog": "- Bootlogo baru Goldenbox TV Hologram 4K\n- Optimasi navigasi remot Netflix (Mode D-pad TV & auto-tutup dialog Google Play)\n- Peningkatan stabilitas dan performa sistem"
 }
