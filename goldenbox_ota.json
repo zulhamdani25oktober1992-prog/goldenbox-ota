@@ -1,8 +1,8 @@
 {
-    "version_code": 32,
-    "version_name": "1.1.21",
+    "version_code": 33,
+    "version_name": "1.1.22",
     "zip_url": "https://raw.githubusercontent.com/zulhamdani25oktober1992-prog/goldenbox-ota/refs/heads/main/goldenbox_update.zip",
-    "sha256": "03152766b262ff124d2aafa605bd247735265bb5f363cb8e80db130ba89b832a",
+    "sha256": "ca47cc68de3ece08e7d6baa64bdaa32ac7d6efad21aeded725bd40f25a4e240a",
     "reboot": true,
-    "changelog": "- Perbaikan instalasi APK dari flashdisk agar jauh lebih cepat (dexopt quicken & matikan delay verifikasi Play Protect)\n- Bootlogo Goldenbox TV Hologram 4K\n- Optimasi navigasi remot Netflix (Mode D-pad TV & auto-tutup dialog Google Play)"
+    "changelog": "- Perbaikan otomatis Toko STB (izin folder cache/data agar unduh & update aplikasi selalu lancar)\n- Perbaikan instalasi APK dari flashdisk jauh lebih cepat (dexopt quicken & matikan delay Play Protect)\n- Bootlogo Goldenbox TV Hologram 4K & optimasi navigasi remot Netflix"
 }
