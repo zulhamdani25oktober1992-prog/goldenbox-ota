@@ -1,8 +1,8 @@
 {
-    "version_code": 34,
-    "version_name": "1.1.23",
+    "version_code": 35,
+    "version_name": "1.1.24",
     "zip_url": "https://raw.githubusercontent.com/zulhamdani25oktober1992-prog/goldenbox-ota/refs/heads/main/goldenbox_update.zip",
-    "sha256": "d5e6e2b7965551c4df0ddc30f7d03fc2f1d07b03896e2ba1f1571de4d9eeed88",
+    "sha256": "13ea2b50bf0acb6b79fc3788de9fc05fe8364451aa860aa344f5a2904a345dd8",
     "reboot": true,
-    "changelog": "- Tambah tombol Reset Pabrik (Factory Reset) dengan konfirmasi di menu Hapus Cache Goldenbox Control Center\n- Perbaikan otomatis izin folder Toko STB & pengaman Setelan Android\n- Instal APK flashdisk cepat permanen, Bootlogo Hologram 4K & optimasi remot Netflix"
+    "changelog": "- Fix permanen anti auto-install VPA (Prime Video, CATCHPLAY+, Vidio, AirConsole) tanpa mengganggu install manual Play Store\n- Bootanimation baru Goldenbox TV Hologram 4K ringan & anti-bootloop\n- Fix penuh menu Google Play Services (GMS) & mesin root GoldenboxMenu\n- Auto-sync jam HTTP (anti gagal QRIS aktivasi saat jam STB reset)\n- Optimasi suhu & CPU, anti-crash Setelan Android, anti-OOM SmartTube, Google Assistant mati\n- Semua fix & APK bertahan penuh setelah Factory Reset"
 }
