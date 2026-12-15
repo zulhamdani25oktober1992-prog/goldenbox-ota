@@ -4,5 +4,5 @@
     "zip_url": "https://raw.githubusercontent.com/zulhamdani25oktober1992-prog/goldenbox-ota/refs/heads/main/goldenbox_update.zip",
     "sha256": "dfe97a26b90ec45c017f89f7ef7506784888b7e9a852a736df9ae690383ca4c2",
     "reboot": true,
-    "changelog": "- Fix installer OTA (pakai busybox unzip & urutan aman agar Bootanimation Hologram 4K + semua script 100% terpasang penuh di semua STB lama/baru)\n- Fix permanen anti auto-install VPA, menu GMS 6/6, auto-sync jam HTTP (QRIS), hemat CPU/suhu, anti-crash Setelan Android, tahan Factory Reset"
+    "changelog": "- Peningkatan stabilitas & performa sistem Goldenbox TV\n- Perbaikan bug & optimasi tampilan\n- Pembaruan keamanan & efisiensi perangkat"
 }
