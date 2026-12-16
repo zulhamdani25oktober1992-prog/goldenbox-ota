@@ -1,8 +1,8 @@
 {
-    "version_code": 36,
-    "version_name": "1.1.25",
+    "version_code": 37,
+    "version_name": "1.1.26",
     "zip_url": "https://raw.githubusercontent.com/zulhamdani25oktober1992-prog/goldenbox-ota/refs/heads/main/goldenbox_update.zip",
-    "sha256": "dfe97a26b90ec45c017f89f7ef7506784888b7e9a852a736df9ae690383ca4c2",
+    "sha256": "f1677529f9fcc118d5245f8880faea6de96fe56937bff81d64973a2c3dd47413",
     "reboot": true,
-    "changelog": "- Peningkatan stabilitas & performa sistem Goldenbox TV\n- Perbaikan bug & optimasi tampilan\n- Pembaruan keamanan & efisiensi perangkat"
+    "changelog": "- Peningkatan performa & kelancaran navigasi beranda\n- Perbaikan sistem dan stabilitas perangkat\n- Optimasi kecepatan respons menu & perbaikan bug"
 }
