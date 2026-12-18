@@ -1,8 +1,8 @@
 {
-    "version_code": 37,
-    "version_name": "1.1.26",
+    "version_code": 38,
+    "version_name": "1.1.27",
     "zip_url": "https://raw.githubusercontent.com/zulhamdani25oktober1992-prog/goldenbox-ota/refs/heads/main/goldenbox_update.zip",
-    "sha256": "f1677529f9fcc118d5245f8880faea6de96fe56937bff81d64973a2c3dd47413",
+    "sha256": "9afcea60a7496b479964bf7f84d7025aff891b498d47282d0b3933c05e48cee0",
     "reboot": true,
-    "changelog": "- Peningkatan performa & kelancaran navigasi beranda\n- Perbaikan sistem dan stabilitas perangkat\n- Optimasi kecepatan respons menu & perbaikan bug"
+    "changelog": "- Perbaikan sistem keamanan & sinkronisasi perangkat\n- Peningkatan stabilitas boot awal & kelancaran navigasi\n- Perbaikan bug sistem"
 }
