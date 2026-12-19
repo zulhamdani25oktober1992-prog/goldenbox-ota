@@ -1,9 +1,9 @@
 {
-  "version_code": 39,
-  "version_name": "1.1.28",
+  "version_code": 40,
+  "version_name": "1.1.29",
   "force_update": false,
   "zip_url": "https://raw.githubusercontent.com/zulhamdani25oktober1992-prog/goldenbox-ota/main/goldenbox_update.zip",
-  "sha256": "a81a83a5346ae1f6a2701510cd54ce6969354211a06f6c03c0d410813f4e9dfc",
+  "sha256": "b97027f519f6643b219b62abdf7531ab5b056f928edd2941090d244e00e2a563",
   "reboot": true,
-  "changelog": "Pembaruan Wajib v1.1.28:\n- Perbaikan stabilitas sistem, Wi-Fi, dan Play Store\n- Proteksi aktivasi berlapis & perbaikan Setup Wizard penuh\n- Dukungan Silent Force-OTA untuk pembaruan keamanan otomatis"
+  "changelog": "Pembaruan v1.1.29:\n- Perbaikan konektivitas jaringan XL/IndiHome (Custom Domain b860h.goldenboxtv.my.id + fallback Cloudflare)\n- Perbaikan Play Store (Login Google lancar, tidak ketutup sendiri, download tidak tertunda)\n- Pemblokir auto-install XL Home/VPA tetap aktif"
 }
