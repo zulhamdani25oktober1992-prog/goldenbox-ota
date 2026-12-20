@@ -1,9 +1,9 @@
 {
-  "version_code": 40,
-  "version_name": "1.1.29",
+  "version_code": 41,
+  "version_name": "1.1.30",
   "force_update": false,
   "zip_url": "https://raw.githubusercontent.com/zulhamdani25oktober1992-prog/goldenbox-ota/main/goldenbox_update.zip",
-  "sha256": "b97027f519f6643b219b62abdf7531ab5b056f928edd2941090d244e00e2a563",
+  "sha256": "466260f4edbf7fd5b8522b5f7dce6d88a488153e9cebb54eca6635cfd23bf89d",
   "reboot": true,
-  "changelog": "Pembaruan v1.1.29:\n- Perbaikan konektivitas jaringan XL/IndiHome (Custom Domain b860h.goldenboxtv.my.id + fallback Cloudflare)\n- Perbaikan Play Store (Login Google lancar, tidak ketutup sendiri, download tidak tertunda)\n- Pemblokir auto-install XL Home/VPA tetap aktif"
+  "changelog": "Pembaruan v1.1.30 (Build 41):\n- Optimasi hemat kuota server (cek status aktivasi 1x/24 jam + loop 1 jam + sync langsung saat aktivasi)\n- Perbaikan konektivitas jaringan XL/IndiHome (Custom Domain b860h.goldenboxtv.my.id + fallback Cloudflare)\n- Perbaikan Play Store (Login Google lancar, tidak ketutup sendiri, download tidak tertunda)\n- Pemblokir auto-install XL Home/VPA tetap aktif"
 }
