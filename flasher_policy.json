@@ -1,5 +1,5 @@
 {
-  "min_version": "1.1.30",
-  "revoked_versions": ["1.1.26", "1.1.27", "1.1.28"],
-  "message": "Versi Goldenbox Flasher ini sudah dinonaktifkan demi keamanan. Silakan download versi terbaru melalui Bot Telegram @goldentvbox_bot."
+  "min_version": "1.1.26",
+  "revoked_versions": [],
+  "message": ""
 }
