@@ -5,5 +5,5 @@
   "zip_url": "https://github.com/zulhamdani25oktober1992-prog/goldenbox-ota/releases/download/v1.1.32/goldenbox_update.zip",
   "sha256": "a310f2ac86f8e71e221980f2381cd165a808cae5038a111cd623c821d9602e04",
   "reboot": true,
-  "changelog": "Pembaruan v1.1.32 (Build 43):\n- Optimasi hemat kuota & anti-lock: STB aktif (paid) lapor arsip 1x ke Portal lalu 0 ping selamanya (aman Factory Reset)\n- Optimasi Goldenbox Menu & Cuaca: cek lokasi /api/netinfo cukup 1x lalu simpan permanen (0 ping berulang ke Cloudflare)\n- Termasuk seluruh perbaikan v1.1.31: YouTube anti-blank, Power Menu 0 ms, Volume tema Hitam-Emas, Channel YouTube Beranda tanpa akun Google, & anti-bloatware XL Home permanen"
+  "changelog": "Perbaikan bug dan peningkatan stabilitas sistem."
 }
