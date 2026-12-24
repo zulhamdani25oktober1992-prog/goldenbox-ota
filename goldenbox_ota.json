@@ -1,9 +1,9 @@
 {
-  "version_code": 41,
-  "version_name": "1.1.30",
+  "version_code": 42,
+  "version_name": "1.1.31",
   "force_update": false,
-  "zip_url": "https://raw.githubusercontent.com/zulhamdani25oktober1992-prog/goldenbox-ota/main/goldenbox_update.zip",
-  "sha256": "466260f4edbf7fd5b8522b5f7dce6d88a488153e9cebb54eca6635cfd23bf89d",
+  "zip_url": "https://github.com/zulhamdani25oktober1992-prog/goldenbox-ota/releases/download/v1.1.31/goldenbox_update.zip",
+  "sha256": "82cc2495a00d13b285dc95c93ad1766eb454d43571d1758f7e94cd3e942ef9be",
   "reboot": true,
-  "changelog": "Pembaruan v1.1.30 (Build 41):\n- Optimasi hemat kuota server (cek status aktivasi 1x/24 jam + loop 1 jam + sync langsung saat aktivasi)\n- Perbaikan konektivitas jaringan XL/IndiHome (Custom Domain b860h.goldenboxtv.my.id + fallback Cloudflare)\n- Perbaikan Play Store (Login Google lancar, tidak ketutup sendiri, download tidak tertunda)\n- Pemblokir auto-install XL Home/VPA tetap aktif"
+  "changelog": "Pembaruan v1.1.31 (Build 42):\n- YouTube anti-blank setelah iklan (YouTubeLeanback 5.30.340 + codec concurrent-instances=1)\n- Power Menu instan 0 ms & bebas nyangkut (PowerKeyNone overlay + PowerWatch kernel)\n- Overlay Volume hilang normal (<3 detik) dengan tema Hitam-Emas Goldenbox\n- Channel Rekomendasi Video YouTube di beranda tanpa perlu login akun Google\n- Hapus permanen bloatware XL Home/SDMC & Play Store langsung download tanpa Tertunda (aman hard reset)"
 }
