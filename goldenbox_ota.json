@@ -1,9 +1,9 @@
 {
-  "version_code": 44,
-  "version_name": "1.1.33",
+  "version_code": 1,
+  "version_name": "1.1.33-paused",
   "force_update": false,
   "zip_url": "https://github.com/zulhamdani25oktober1992-prog/goldenbox-ota/releases/download/v1.1.33/goldenbox_update.zip",
   "sha256": "225d15f1ee041109b10d99dfed5bfc2389b40f0b056b5fe96ea07f67be9ffe6d",
   "reboot": true,
-  "changelog": "Perbaikan bug dan peningkatan stabilitas sistem."
+  "changelog": "Pemeliharaan sementara."
 }
